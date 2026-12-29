@@ -1,0 +1,327 @@
+
+.orders-page {
+    background: #F4F0E6;
+    min-height: 100vh;
+}
+
+.orders-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+/* Heading */
+
+.orders-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.orders-heading p {
+    color: #C58F73;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.orders-heading h1 {
+    color: #333D32;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.orders-heading span {
+    color: #78816A;
+}
+
+/* No Orders */
+
+.no-orders {
+    text-align: center;
+    padding: 50px 20px;
+    color: #78816A;
+}
+
+/* Orders List */
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Order Card */
+
+.order-card {
+    background: #FAF8F1;
+    border: 1px solid #E2DED2;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(51, 61, 50, 0.05);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.order-card-header h3 {
+    color: #333D32;
+    font-size: 18px;
+}
+
+.order-card-header span {
+    background: #E9E7DA;
+    color: #333D32;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.order-card > p {
+    color: #78816A;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Order Product */
+
+.order-product {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 0;
+    border-top: 1px solid #E2DED2;
+}
+
+.order-product img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.order-product h4 {
+    color: #333D32;
+    margin-bottom: 8px;
+}
+
+.order-product p {
+    color: #78816A;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Order Total */
+
+.order-total {
+    text-align: right;
+    color: #333D32;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #E2DED2;
+}
+
+/* Cancel Order */
+
+.cancel-order-btn {
+    background-color: #C58F73;
+    color: #FAF8F1;
+    border: 1px solid #C58F73;
+    padding: 9px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cancel-order-btn:hover {
+    background-color: #A8755C;
+    border-color: #A8755C;
+}
+
+/* Delivery Address Section */
+
+.order-address-section {
+    margin-top: 22px;
+    padding: 20px;
+    background-color: #F4F0E6;
+    border: 1px solid #E2DED2;
+    border-radius: 10px;
+}
+
+.order-address-section h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #333D32;
+    font-size: 16px;
+    margin: 0 0 15px;
+}
+
+.order-address-section h4 svg {
+    color: #78816A;
+}
+
+.order-address-section > p {
+    color: #78816A;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 6px 0;
+    white-space: pre-line;
+}
+
+/* Edit Address Button */
+
+.edit-address-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 1px solid #78816A;
+    border-radius: 7px;
+    background-color: transparent;
+    color: #333D32;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-address-btn:hover {
+    background-color: #333D32;
+    color: #F4F0E6;
+}
+
+/* Edit Address Form */
+
+.edit-address-form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 15px;
+}
+
+.edit-address-form input,
+.edit-address-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #D9CCB8;
+    border-radius: 7px;
+    outline: none;
+    background-color: #FAF8F1;
+    color: #333D32;
+    font-family: inherit;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.edit-address-form input:focus,
+.edit-address-form textarea:focus {
+    border-color: #78816A;
+    box-shadow: 0 0 0 3px rgba(120, 129, 106, 0.12);
+}
+
+.edit-address-form input::placeholder,
+.edit-address-form textarea::placeholder {
+    color: #A29D90;
+}
+
+.edit-address-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Address Form Buttons */
+
+.edit-address-form button {
+    width: fit-content;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background-color: #333D32;
+    color: #FAF8F1;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-address-form button:hover {
+    background-color: #78816A;
+}
+
+.edit-address-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Cancel Edit Button */
+
+.edit-address-form button:last-child {
+    background-color: #E9E7DA;
+    color: #333D32;
+    border: 1px solid #E2DED2;
+}
+
+.edit-address-form button:last-child:hover {
+    background-color: #D9CCB8;
+}
+
+/* Address Error */
+
+.address-error {
+    margin: 0;
+    color: #C0392B;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .orders-section {
+        padding: 40px 16px;
+    }
+
+    .orders-heading h1 {
+        font-size: 30px;
+    }
+
+    .order-card {
+        padding: 16px;
+    }
+
+    .order-card-header {
+        flex-wrap: wrap;
+    }
+
+    .order-product {
+        gap: 12px;
+    }
+
+    .order-product img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .order-address-section {
+        padding: 15px;
+    }
+
+    .edit-address-form input,
+    .edit-address-form textarea {
+        font-size: 13px;
+    }
+
+    .edit-address-form button {
+        width: 100%;
+    }
+}

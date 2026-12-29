@@ -1,0 +1,200 @@
+
+/* ==============================
+   Admin Login Page
+================================ */
+
+.admin-login {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #F4F0E6;
+    color: #333D32;
+    box-sizing: border-box;
+}
+
+/* Heading */
+
+.admin-login h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333D32;
+    margin: 0 0 20px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* Login Form */
+
+.admin-login form {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #FAF8F1;
+    border: 1px solid #E2DED2;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(51, 61, 50, 0.08);
+    box-sizing: border-box;
+}
+
+/* Email and Password Inputs */
+
+.admin-login form input {
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 0 15px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #333D32;
+    background-color: #FFFFFF;
+    border: 1px solid #D9CCB8;
+    border-radius: 9px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-login form input::placeholder {
+    color: #78816A;
+}
+
+.admin-login form input:focus {
+    border-color: #78816A;
+    box-shadow: 0 0 0 3px rgba(120, 129, 106, 0.12);
+}
+
+/* Password Input Wrapper */
+
+.admin-login .password-input-wrapper {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 0;
+    margin: 0;
+    border: none !important;
+    outline: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    box-sizing: border-box;
+}
+
+/* Password Field */
+
+.admin-login .password-input-wrapper input {
+    width: 100%;
+    height: 46px;
+    padding: 0 45px 0 15px;
+    margin: 0;
+    border: 1px solid #D9CCB8;
+    border-radius: 9px;
+    background-color: #FFFFFF;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.admin-login .password-input-wrapper input:focus {
+    border-color: #78816A;
+    box-shadow: 0 0 0 3px rgba(120, 129, 106, 0.12);
+}
+
+/* Show / Hide Password Button */
+
+.admin-login .password-toggle-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    color: #78816A;
+    background: transparent;
+    border: none !important;
+    outline: none;
+    box-shadow: none !important;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.admin-login .password-toggle-btn:hover {
+    color: #333D32;
+}
+
+/* Error Message */
+
+.admin-login form p {
+    margin: -8px 0 0;
+    color: #C0392B;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Login Button */
+
+.admin-login form > button[type="submit"] {
+    width: 100%;
+    height: 46px;
+    padding: 0 15px;
+    margin-top: 3px;
+    background-color: #333D32;
+    color: #FAF8F1;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.admin-login form > button[type="submit"]:hover {
+    background-color: #78816A;
+}
+
+.admin-login form > button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .admin-login {
+        padding: 35px 15px;
+    }
+
+    .admin-login h2 {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .admin-login form {
+        max-width: 100%;
+        padding: 25px 20px;
+        gap: 16px;
+        border-radius: 14px;
+    }
+
+    .admin-login form input,
+    .admin-login .password-input-wrapper,
+    .admin-login .password-input-wrapper input {
+        height: 44px;
+    }
+
+    .admin-login form > button[type="submit"] {
+        height: 44px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,336 @@
+
+/* Main Layout */
+.admin-layout {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F4F0E6;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 75px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #333D32;
+    color: #FAF8F1;
+    padding: 28px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+    z-index: 1000;
+    transition: width 0.3s ease, padding 0.3s ease;
+}
+
+.admin-sidebar:hover {
+    width: 250px;
+    padding: 28px 18px;
+    align-items: stretch;
+}
+
+/* Logo */
+.admin-sidebar h2 {
+    font-size: 0;
+    text-align: center;
+    margin: 0 0 40px;
+    white-space: nowrap;
+}
+
+.admin-sidebar h2::before {
+    content: "M";
+    font-size: 25px;
+}
+
+.admin-sidebar:hover h2 {
+    font-size: 25px;
+}
+
+.admin-sidebar:hover h2::before {
+    content: "";
+}
+
+/* Sidebar Navigation */
+.admin-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-sidebar nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    text-decoration: none;
+    color: #E9E7DA;
+    padding: 13px 10px;
+    border-radius: 9px;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.admin-sidebar:hover nav a {
+    justify-content: flex-start;
+    padding-left: 16px;
+}
+
+.admin-sidebar nav a svg {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+}
+
+.admin-sidebar nav a span {
+    display: none;
+}
+
+.admin-sidebar:hover nav a span {
+    display: inline;
+}
+
+.admin-sidebar nav a:hover {
+    background-color: #496044;
+    color: #FFFFFF;
+}
+
+.admin-sidebar nav a.active {
+    background-color: #78816A;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Main Content */
+.admin-main {
+    margin-left: 75px;
+    width: calc(100% - 75px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+/* Shift Main Content when Sidebar Expands */
+.admin-layout:has(.admin-sidebar:hover) .admin-main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+}
+
+/* Header */
+.admin-header {
+    height: 75px;
+    min-height: 75px;
+    width: calc(100% - 75px);
+    position: fixed;
+    top: 0;
+    left: 75px;
+    z-index: 999;
+    background-color: #FAF8F1;
+    border-bottom: 1px solid #E2DED2;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    transition: left 0.3s ease, width 0.3s ease;
+}
+
+.admin-header h3 {
+    color: #333D32;
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Shift Header when Sidebar Expands */
+.admin-layout:has(.admin-sidebar:hover) .admin-header {
+    left: 250px;
+    width: calc(100% - 250px);
+}
+
+/* Page Content */
+.admin-content {
+    width: 100%;
+    margin-top: 75px;
+    min-height: calc(100vh - 75px);
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* Admin Profile Dropdown */
+.admin-profile-dropdown {
+    position: relative;
+}
+
+.admin-profile-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #333D32;
+    padding: 5px;
+}
+
+.admin-profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #78816A;
+    color: #FAF8F1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.admin-profile-trigger svg {
+    flex-shrink: 0;
+}
+
+/* Profile Menu */
+.admin-profile-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    background-color: #FAF8F1;
+    border: 1px solid #E2DED2;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    z-index: 1100;
+}
+
+.admin-profile-name {
+    padding: 8px 10px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333D32;
+    border-bottom: 1px solid #E2DED2;
+}
+
+/* Dropdown Links and Buttons */
+.admin-profile-menu a,
+.admin-profile-menu button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    background: transparent;
+    color: #333D32;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.admin-profile-menu a svg,
+.admin-profile-menu button svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.admin-profile-menu a:hover,
+.admin-profile-menu button:hover {
+    background-color: #E9E7DA;
+}
+
+/* Mobile Responsive */
+@media (max-width: 550px) {
+
+    .admin-sidebar {
+        width: 65px;
+        padding: 20px 7px;
+    }
+
+    .admin-sidebar:hover {
+        width: 65px;
+        padding: 20px 7px;
+        align-items: center;
+    }
+
+    .admin-sidebar h2::before {
+        font-size: 22px;
+    }
+
+    .admin-sidebar:hover h2 {
+        font-size: 0;
+    }
+
+    .admin-sidebar:hover h2::before {
+        content: "M";
+    }
+
+    .admin-sidebar nav a {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .admin-sidebar:hover nav a {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .admin-sidebar nav a span {
+        display: none;
+    }
+
+    .admin-main {
+        margin-left: 65px;
+        width: calc(100% - 65px);
+    }
+
+    .admin-layout:has(.admin-sidebar:hover) .admin-main {
+        margin-left: 65px;
+        width: calc(100% - 65px);
+    }
+
+    .admin-header {
+        left: 65px;
+        width: calc(100% - 65px);
+        padding: 0 12px;
+    }
+
+    .admin-layout:has(.admin-sidebar:hover) .admin-header {
+        left: 65px;
+        width: calc(100% - 65px);
+    }
+
+    .admin-header h3 {
+        font-size: 15px;
+    }
+
+    .admin-profile-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .admin-profile-trigger {
+        gap: 6px;
+    }
+
+    .admin-profile-menu {
+        width: 175px;
+    }
+
+    .admin-content {
+        padding: 15px 10px;
+    }
+}

@@ -1,0 +1,789 @@
+{
+  "admin": [
+    {
+      "id": "1",
+      "name": "Anurag Manikuttan",
+      "email": "mossora@anurag.com",
+      "password": "admin1234"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Glass Terrariums",
+      "category": "Terrariums",
+      "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-24-at-2.41.57-PM.jpg?v=1788262634&width=832",
+      "description": "Handcrafted 270ml glass terrarium with live moss, Fittonia, and spiderwood—perfect for adding greenery to your desk or home."
+    },
+    {
+      "id": "2",
+      "name": "Aquatic Plants",
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/bolbitis-heteroclita-diformis-on-rock.jpg?v=1795008430&width=832",
+      "description": "Bolbitis heteroclita is a beautiful aquatic fern with delicate green leaves, perfect for attaching to rocks and creating a natural look in aquariums."
+    },
+    {
+      "id": "3",
+      "name": "Aquarium Decors",
+      "category": "Aquarium Decors",
+      "image": "https://terrariumlabs.in/cdn/shop/files/image_88475a08.png?v=1788263523&width=832",
+      "description": "Elevate terrariums, aquascapes, and paludariums with Faux King’s Canyon hardscape,realistic, durable depth and texture."
+    },
+    {
+      "id": "4",
+      "name": "PDIY Terrarium Kit for Beginners with Live Moss",
+      "category": "Terrarium Kit",
+      "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+      "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home."
+    }
+  ],
+  "products": [
+    {
+      "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+      "category": "Terrariums",
+      "price": 1500,
+      "stock": 4,
+      "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+      "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior.",
+      "id": "1",
+      "isDeleted": false
+    },
+    {
+      "title": "Staurogyne repens | Tissue Culture Plant",
+      "category": "Plants",
+      "price": 260,
+      "stock": 3,
+      "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+      "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape.",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "Handcrafted Mini Glass Bottle Terrarium with Cork, 100ml",
+      "price": 450,
+      "category": "Terrariums",
+      "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-05-at-4.15.04-PM.jpg?v=1788262374&width=832",
+      "description": "Small indoor succulent plant",
+      "stock": 1
+    },
+    {
+      "id": "4",
+      "title": "PDIY Terrarium Kit for Beginners with Live Moss",
+      "price": 1400,
+      "category": "Terrarium Kit",
+      "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+      "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home.",
+      "stock": 10
+    },
+    {
+      "id": "5",
+      "title": "Cystorchis 'Red Papua' - Rare Jewel Orchid",
+      "price": 1200,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/images_5_9f181f3f-7366-4573-aef9-d7c2a89a85d7.jpg?v=1790524577&width=1920",
+      "description": "Rare Papuan jewel orchid with deep red-toned patterned foliage. Low-medium indirect light, high humidity (70-85%), well-draining sphagnum/bark mix, keep evenly moist. Best in closed terrariums.",
+      "stock": 9
+    },
+    {
+      "id": "6",
+      "title": "Ludisia alba (White-Veined Jewel Orchid) - Rare Terrarium Plant",
+      "price": 999,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/7D9979A6-7B7B-4D76-A47F-76BF0327AEF8.webp?v=1790522297&width=832",
+      "description": "Rare jewel orchid with dark green, white-veined leaves. Low-medium indirect light, moderate-high humidity (60-75%), well-draining sphagnum/bark mix, keep evenly moist.",
+      "stock": 5
+    },
+    {
+      "id": "7",
+      "title": "Green Fittonia with Red Streaks – Vibrant Pink Veined Nerve Plant for Terrariums",
+      "price": 129,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/ChatGPT-Image-Aug-22-2026-05_12_32-PM.png?v=1788263580&width=832",
+      "description": "Green Fittonia with red streaks adds bold color to terrariums. Pink-veined leaves love warm humidity—perfect for closed terrariums and vivariums.",
+      "stock": 7
+    },
+    {
+      "title": "Fittonia Plant White Green (Nerve Plant) | Live Terrarium & Indoor Plant",
+      "category": "Plants",
+      "price": 129,
+      "stock": 1,
+      "image": "https://terrariumlabs.in/cdn/shop/files/61GBFnt8B5L._AC_UF10001000_QL80.jpg?v=1788261815&width=832",
+      "description": "Sale: Fittonia Green Nerve Plant, a humidity-loving tropical houseplant for terrariums, paludariums, and bright indoor decor.",
+      "id": "8"
+    },
+    {
+      "id": "9",
+      "title": "Mood Moss (Dicranum scoparium) | Premium Live Terrarium Moss | Fresh Natural Cushion Moss in 3 inch Pot",
+      "price": 579,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/shopping.webp?v=1788262382&width=832",
+      "description": "Mood Moss (Dicranum scoparium) adds lush, cushiony green texture to terrariums, vivariums, paludariums, and fairy gardens.",
+      "stock": 10,
+      "isDeleted": false
+    },
+    {
+      "id": "10",
+      "title": "Alternanthera reineckii ‘Rosanervig’ – Tissue Culture Pot",
+      "price": 259,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/images_19.jpg?v=1794990736&width=832",
+      "description": "Alternanthera reineckii ‘Rosanervig’ is a beautiful aquatic plant with green leaves and attractive pink veins. It adds a bright, colourful look to planted aquariums. Tissue culture grown, clean and free from pests.",
+      "stock": 10
+    },
+    {
+      "id": "11",
+      "title": "Bolbitis heteroclita — Rock",
+      "price": 250,
+      "category": "Plants",
+      "image": "https://terrariumlabs.in/cdn/shop/files/bolbitis-heteroclita-diformis-on-rock.jpg?v=1795008430&width=832",
+      "description": "Bolbitis heteroclita is a beautiful green aquatic fern with delicate, textured leaves. Attached to a rock, it adds a natural look to aquariums and is easy to maintain.",
+      "stock": 10
+    },
+    {
+      "id": "12",
+      "title": "The Three Little Monks™ – Set of 3 Mini Terrariums | Joy, Peace & Contentment",
+      "price": 2100,
+      "category": "Terrariums",
+      "image": "https://terrariumlabs.in/cdn/shop/files/WhatsAppImage2026-09-26at3.28.13PM.jpg?v=1790417831&width=832",
+      "description": "Three tiny gardens. Three little monks. Three gentle reminders to slow down. The Three Little Monks™ is a handcrafted set of three miniature terrariums, each featuring a cheerful little monk nestled amongst living moss and greenery. Together, they represent Joy, Peace & Contentment—a charming living gift for a desk, bedside table, meditation corner or someone who could simply use a little more green in their day.",
+      "stock": 10
+    },
+    {
+      "id": "13",
+      "title": "Miniature Live Terrarium | Handmade Mini Ecosystem ",
+      "price": 750,
+      "category": "Terrariums",
+      "image": "https://terrariumlabs.in/cdn/shop/files/ChatGPT-Image-Sep-1-2026-11_36_40-PM.png?v=1789102329&width=832",
+      "description": "Bring a tiny living landscape to your desk, shelf or bedside with our 270 ml Miniature Live Terrarium. Each handcrafted glass terrarium combines live miniature plants, lush greenery, layered substrate and charming miniature details to create a little world of its own.",
+      "stock": 10
+    },
+    {
+      "id": "14",
+      "title": "HTM D175 Glass Terrarium Bowl with Integrated LED Light - Durable & Efficient",
+      "price": 3400,
+      "category": "Terrariums",
+      "image": "https://terrariumlabs.in/cdn/shop/files/terrarium-bowl-with-light.jpg?v=1788258540&width=832",
+      "description": "The HTM D175 Terrarium Bowl with Light offers a reliable and stylish solution for terrariums. Its durable glass construction ensures long-lasting use, while the integrated LED light provides optimal illumination for healthy plant growth and clear display. Ideal for hobbyists seeking a seamless blend of functionality and modern design.",
+      "stock": 4
+    },
+    {
+      "title": "Pin Cushion Moss (Leucobryum) – Premium Live Moss for Terrariums",
+      "category": "Plants",
+      "price": 400,
+      "stock": 9,
+      "image": "https://terrariumlabs.in/cdn/shop/files/51Obp6jE1BL.jpg?v=1788263591&width=832",
+      "description": "Bring a lush, miniature-forest look to your terrarium with premium Pin Cushion Moss (Leucobryum). Loved for its soft, dense, cushion-like growth and vibrant green appearance, this live moss is ideal for closed terrariums, bottle gardens, miniature landscapes, vivariums and moss arrangements.",
+      "id": "15"
+    },
+    {
+      "title": "Exo-Terra Paludariums Natural Terrarium",
+      "category": "Aquarium Decors",
+      "price": 17000,
+      "stock": 4,
+      "image": "https://www.maplepets.in/wp-content/uploads/2024/11/PT2612_01-768x768.webp",
+      "description": "Front window ventilation\nDual doors for an escape-free access\nWaterproof bottom\nRaised bottom frame\nHigh quality stainless steel mesh cover\nLocks to prevent escape\nEasy-twist screen cover lock\nClosable inlets for wires and tubing\nBackground included\nBackground cut-out for wires and tubing",
+      "id": "16"
+    },
+    {
+      "title": "Glass Terrarium Display Box,",
+      "category": "Aquarium Decors",
+      "price": 1000,
+      "stock": 19,
+      "image": "https://m.media-amazon.com/images/I/61fBIRXr06L.jpg",
+      "description": "Handcrafted Clear Aquarium Tank for Plants, Modern Home Decor\n",
+      "id": "17"
+    },
+    {
+      "title": "home plant",
+      "category": "Plants",
+      "price": 50,
+      "stock": 5,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.BUJxZKkFF_Nyx_6UvOz_ygHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "indoor plants",
+      "id": "18"
+    }
+  ],
+  "users": [
+    {
+      "name": "anurag",
+      "email": "kannank2497@gmail.com",
+      "password": "12345678",
+      "id": 1,
+      "isBlocked": false
+    },
+    {
+      "name": "arun",
+      "email": "k2497@gmail.com",
+      "password": "987654321",
+      "id": 2,
+      "isBlocked": false
+    },
+    {
+      "name": "sabith",
+      "email": "abc@gmail.com",
+      "password": "123456",
+      "id": 3
+    },
+    {
+      "name": "anu",
+      "email": "anu@gmail.com",
+      "password": "anu1234567",
+      "id": 4,
+      "isBlocked": false
+    },
+    {
+      "name": "anuragk",
+      "email": "anuragk@gmail.com",
+      "password": "anurag12345678",
+      "id": 5
+    },
+    {
+      "name": "naseef",
+      "email": "naseefkp@gmail.com",
+      "password": "123456789",
+      "id": 6
+    },
+    {
+      "name": "anuk",
+      "email": "anuk1234@gamil.com",
+      "password": "Anu123456@",
+      "id": 7
+    },
+    {
+      "name": "anuragkk",
+      "email": "anurak1234@gami.com",
+      "password": "Anurag@12345",
+      "id": 8
+    }
+  ],
+  "orders": [
+    {
+      "id": 1797233610919,
+      "userId": 4,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "category": "Plants",
+          "quantity": 1,
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape."
+        }
+      ],
+      "totalAmount": 260,
+      "status": "Delivered",
+      "orderDate": "2026-12-14T07:33:30.919Z"
+    },
+    {
+      "id": 1797235174418,
+      "userId": 4,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "7",
+          "title": "Green Fittonia with Red Streaks – Vibrant Pink Veined Nerve Plant for Terrariums",
+          "price": 129,
+          "image": "https://terrariumlabs.in/cdn/shop/files/ChatGPT-Image-Aug-22-2026-05_12_32-PM.png?v=1788263580&width=832",
+          "category": "Plants",
+          "quantity": 3,
+          "description": "Green Fittonia with red streaks adds bold color to terrariums. Pink-veined leaves love warm humidity—perfect for closed terrariums and vivariums."
+        }
+      ],
+      "totalAmount": 387,
+      "status": "Processing",
+      "orderDate": "2026-12-14T07:59:34.419Z"
+    },
+    {
+      "id": 1797235355513,
+      "userId": 5,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "category": "Plants",
+          "quantity": 1,
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape."
+        }
+      ],
+      "totalAmount": 260,
+      "status": "Shipped",
+      "orderDate": "2026-12-14T08:02:35.513Z"
+    },
+    {
+      "id": 1797490438969,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "anu",
+        "email": "anu@gmail.com",
+        "phone": "1234567890",
+        "address": "setdxhfn",
+        "city": "dfh",
+        "pincode": "123456",
+        "payment": "Online"
+      },
+      "items": [
+        {
+          "id": "3",
+          "title": "Handcrafted Mini Glass Bottle Terrarium with Cork, 100ml",
+          "price": 450,
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-05-at-4.15.04-PM.jpg?v=1788262374&width=832",
+          "category": "Terrariums",
+          "quantity": 1,
+          "description": "Small indoor succulent plant"
+        }
+      ],
+      "totalAmount": 450,
+      "status": "Cancelled",
+      "orderDate": "2026-12-17T06:53:58.969Z"
+    },
+    {
+      "id": 1797588276360,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "Areekode",
+        "pincode": "673639",
+        "payment": "Online"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+          "price": 1500,
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+          "category": "Terrariums",
+          "quantity": 1,
+          "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior."
+        }
+      ],
+      "totalAmount": 1500,
+      "status": "Pending",
+      "orderDate": "2026-12-18T10:04:36.360Z"
+    },
+    {
+      "id": 1797778626213,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "Online"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+          "price": 1500,
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+          "category": "Terrariums",
+          "quantity": 2,
+          "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior."
+        }
+      ],
+      "totalAmount": 3000,
+      "status": "Cancelled",
+      "orderDate": "2026-12-20T14:57:06.213Z"
+    },
+    {
+      "id": 1797935178130,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "fvddfvc",
+        "email": "cxxcxcx",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "5",
+          "title": "Cystorchis 'Red Papua' - Rare Jewel Orchid",
+          "price": 1200,
+          "image": "https://terrariumlabs.in/cdn/shop/files/images_5_9f181f3f-7366-4573-aef9-d7c2a89a85d7.jpg?v=1790524577&width=1920",
+          "category": "Plants",
+          "quantity": 1,
+          "description": "Rare Papuan jewel orchid with deep red-toned patterned foliage. Low-medium indirect light, high humidity (70-85%), well-draining sphagnum/bark mix, keep evenly moist. Best in closed terrariums."
+        }
+      ],
+      "totalAmount": 1200,
+      "status": "Cancelled",
+      "orderDate": "2026-12-22T10:26:18.130Z"
+    },
+    {
+      "id": 1797935216518,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "5",
+          "title": "Cystorchis 'Red Papua' - Rare Jewel Orchid",
+          "price": 1200,
+          "image": "https://terrariumlabs.in/cdn/shop/files/images_5_9f181f3f-7366-4573-aef9-d7c2a89a85d7.jpg?v=1790524577&width=1920",
+          "category": "Plants",
+          "quantity": 1,
+          "description": "Rare Papuan jewel orchid with deep red-toned patterned foliage. Low-medium indirect light, high humidity (70-85%), well-draining sphagnum/bark mix, keep evenly moist. Best in closed terrariums."
+        }
+      ],
+      "totalAmount": 1200,
+      "status": "Pending",
+      "orderDate": "2026-12-22T10:26:56.518Z"
+    },
+    {
+      "id": 1798016845378,
+      "userId": 6,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+          "price": 1500,
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+          "category": "Terrariums",
+          "quantity": 1,
+          "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior."
+        },
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "category": "Plants",
+          "quantity": 6,
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape."
+        }
+      ],
+      "totalAmount": 3060,
+      "status": "Shipped",
+      "orderDate": "2026-12-23T09:07:25.378Z"
+    },
+    {
+      "id": 1798035121935,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "anurag",
+        "email": "anurag@gmail.com",
+        "phone": "1234567890",
+        "address": "kalita\n",
+        "city": "areekode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "15",
+          "title": "Pin Cushion Moss (Leucobryum) – Premium Live Moss for Terrariums",
+          "price": 400,
+          "image": "https://terrariumlabs.in/cdn/shop/files/51Obp6jE1BL.jpg?v=1788263591&width=832",
+          "category": "Plants",
+          "quantity": 1,
+          "description": "Bring a lush, miniature-forest look to your terrarium with premium Pin Cushion Moss (Leucobryum). Loved for its soft, dense, cushion-like growth and vibrant green appearance, this live moss is ideal for closed terrariums, bottle gardens, miniature landscapes, vivariums and moss arrangements."
+        }
+      ],
+      "totalAmount": 400,
+      "status": "Processing",
+      "orderDate": "2026-12-23T14:12:01.935Z"
+    },
+    {
+      "id": 1798122323244,
+      "userId": 1,
+      "userDetails": {
+        "fullName": "Anurag Manikuttan.k",
+        "email": "kannank2497@gmail.com",
+        "phone": "8156947355",
+        "address": "Perumparambu School Road\nperumparambu",
+        "city": "areecode",
+        "pincode": "673639",
+        "payment": "COD"
+      },
+      "items": [
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "category": "Plants",
+          "quantity": 3,
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape."
+        }
+      ],
+      "totalAmount": 780,
+      "status": "Pending",
+      "orderDate": "2026-12-24T14:25:23.244Z"
+    }
+  ],
+  "carts": [
+    {
+      "userId": 1,
+      "items": [
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "category": "Plants",
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape.",
+          "stock": 6,
+          "quantity": 2
+        },
+        {
+          "id": "4",
+          "title": "PDIY Terrarium Kit for Beginners with Live Moss",
+          "price": 1400,
+          "category": "Terrarium Kit",
+          "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+          "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home.",
+          "stock": 10,
+          "quantity": 1
+        },
+        {
+          "title": "Pin Cushion Moss (Leucobryum) – Premium Live Moss for Terrariums",
+          "category": "Plants",
+          "price": 400,
+          "stock": 10,
+          "image": "https://terrariumlabs.in/cdn/shop/files/51Obp6jE1BL.jpg?v=1788263591&width=832",
+          "description": "Bring a lush, miniature-forest look to your terrarium with premium Pin Cushion Moss (Leucobryum). Loved for its soft, dense, cushion-like growth and vibrant green appearance, this live moss is ideal for closed terrariums, bottle gardens, miniature landscapes, vivariums and moss arrangements.",
+          "id": "15",
+          "quantity": 1
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "category": "Plants",
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape.",
+          "stock": 8,
+          "quantity": 1
+        }
+      ],
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "items": [],
+      "id": 3
+    },
+    {
+      "userId": 5,
+      "items": [],
+      "id": 4
+    },
+    {
+      "userId": 6,
+      "items": [
+        {
+          "id": "12",
+          "title": "The Three Little Monks™ – Set of 3 Mini Terrariums | Joy, Peace & Contentment",
+          "price": 2100,
+          "category": "Terrariums",
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsAppImage2026-09-26at3.28.13PM.jpg?v=1790417831&width=832",
+          "description": "Three tiny gardens. Three little monks. Three gentle reminders to slow down. The Three Little Monks™ is a handcrafted set of three miniature terrariums, each featuring a cheerful little monk nestled amongst living moss and greenery. Together, they represent Joy, Peace & Contentment—a charming living gift for a desk, bedside table, meditation corner or someone who could simply use a little more green in their day.",
+          "stock": 10,
+          "quantity": 1
+        }
+      ],
+      "id": 5
+    },
+    {
+      "userId": 7,
+      "items": [],
+      "id": 6
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": 1,
+      "items": [
+        {
+          "id": "3",
+          "title": "Handcrafted Mini Glass Bottle Terrarium with Cork, 100ml",
+          "price": 450,
+          "category": "Terrariums",
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-05-at-4.15.04-PM.jpg?v=1788262374&width=832",
+          "description": "Small indoor succulent plant",
+          "stock": 1
+        },
+        {
+          "id": "4",
+          "title": "PDIY Terrarium Kit for Beginners with Live Moss",
+          "price": 1400,
+          "category": "Terrarium Kit",
+          "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+          "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home.",
+          "stock": 10
+        },
+        {
+          "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+          "category": "Terrariums",
+          "price": 1500,
+          "stock": 4,
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+          "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior.",
+          "id": "1",
+          "isDeleted": false
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": "3",
+          "title": "Handcrafted Mini Glass Bottle Terrarium with Cork, 100ml",
+          "price": 450,
+          "category": "Terrariums",
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-05-at-4.15.04-PM.jpg?v=1788262374&width=832",
+          "description": "Small indoor succulent plant",
+          "stock": 1
+        },
+        {
+          "id": "4",
+          "title": "PDIY Terrarium Kit for Beginners with Live Moss",
+          "price": 1400,
+          "category": "Terrarium Kit",
+          "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+          "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home.",
+          "stock": 10
+        }
+      ],
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "id": "4",
+          "title": "PDIY Terrarium Kit for Beginners with Live Moss",
+          "price": 1400,
+          "category": "Terrarium Kit",
+          "image": "https://terrariumlabs.in/cdn/shop/files/Terrarium_Kit_on_Light_Pine_Wood.png?v=1795627752&width=832",
+          "description": "Beginner-friendly DIY terrarium kit, perfect for all ages. A thoughtful gift to create and enjoy a little piece of nature at home.",
+          "stock": 10
+        },
+        {
+          "id": "1",
+          "title": "Closed Art Terrarium in Glass Jar with Live Moss & Fittonia ",
+          "price": 1500,
+          "category": "Terrariums",
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-08-28-at-4.55.54-PM.jpg?v=1788263600&width=832",
+          "description": "Enhance your space with this handcrafted Closed Art Terrarium in Glass Jar featuring vibrant Fittonia and live moss inside a premium glass jar with bamboo lid. Designed as a self-sustaining mini ecosystem, it requires minimal care while bringing a calming, natural green accent to your home or office. Perfect for adding life and texture to any modern interior.",
+          "stock": 0
+        },
+        {
+          "id": "2",
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "price": 260,
+          "category": "Plants",
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape.",
+          "stock": 7
+        }
+      ],
+      "id": 3
+    },
+    {
+      "userId": 5,
+      "items": [
+        {
+          "id": "3",
+          "title": "Handcrafted Mini Glass Bottle Terrarium with Cork, 100ml",
+          "price": 450,
+          "category": "Terrariums",
+          "image": "https://terrariumlabs.in/cdn/shop/files/WhatsApp-Image-2026-07-05-at-4.15.04-PM.jpg?v=1788262374&width=832",
+          "description": "Small indoor succulent plant",
+          "stock": 1
+        },
+        {
+          "id": "6",
+          "title": "Ludisia alba (White-Veined Jewel Orchid) - Rare Terrarium Plant",
+          "price": 999,
+          "category": "Plants",
+          "image": "https://terrariumlabs.in/cdn/shop/files/7D9979A6-7B7B-4D76-A47F-76BF0327AEF8.webp?v=1790522297&width=832",
+          "description": "Rare jewel orchid with dark green, white-veined leaves. Low-medium indirect light, moderate-high humidity (60-75%), well-draining sphagnum/bark mix, keep evenly moist.",
+          "stock": 5
+        }
+      ],
+      "id": 4
+    },
+    {
+      "userId": 6,
+      "items": [
+        {
+          "title": "Staurogyne repens | Tissue Culture Plant",
+          "category": "Plants",
+          "price": 260,
+          "stock": 6,
+          "image": "https://terrariumlabs.in/cdn/shop/files/staurogyne-repens.jpg?v=1794145230&width=832",
+          "description": "Staurogyne repens is a beautiful, compact aquatic plant with bright green leaves, perfect for creating a lush carpet in aquariums. It is easy to maintain and adds a natural, fresh look to your aquascape.",
+          "id": "2"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "userId": 7,
+      "items": [],
+      "id": 6
+    }
+  ]
+}

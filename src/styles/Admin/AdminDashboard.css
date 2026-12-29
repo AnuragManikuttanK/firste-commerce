@@ -1,0 +1,580 @@
+
+/* ==============================
+   Main Dashboard
+================================= */
+
+.admin-dashboard {
+    padding: 25px;
+    background-color: #F4F0E6;
+    min-height: 100vh;
+    color: #333D32;
+    box-sizing: border-box;
+}
+
+.admin-dashboard > h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.admin-dashboard > p {
+    color: #78816A;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+
+/* ==============================
+   Dashboard Summary Cards
+================================= */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.dashboard-card {
+    background-color: #FAF8F1;
+    border: 1px solid #E2DED2;
+    border-radius: 14px;
+    padding: 22px 18px;
+    transition: 0.2s ease;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-card:nth-child(-n+3) {
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(51, 61, 50, 0.08);
+}
+
+.dashboard-card h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #78816A;
+    margin-bottom: 14px;
+}
+
+.dashboard-card h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #333D32;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==============================
+   Common Dashboard Sections
+================================= */
+
+.sales-chart,
+.order-status-chart,
+.monthly-orders-chart,
+.top-selling-products,
+.low-stock-products,
+.recent-orders {
+    background-color: #FAF8F1;
+    border: 1px solid #E2DED2;
+    border-radius: 15px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.sales-chart h3,
+.order-status-chart h3,
+.monthly-orders-chart h3,
+.top-selling-products h3,
+.low-stock-products h3,
+.recent-orders h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333D32;
+    margin: 0 0 22px;
+}
+
+
+/* ==============================
+   Sales Overview Header
+================================= */
+
+.sales-chart {
+    width: 100%;
+    min-width: 0;
+    height: 390px;
+    margin-bottom: 25px;
+}
+
+.sales-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.sales-chart-header h3 {
+    margin: 0;
+}
+
+.sales-chart-header select {
+    padding: 9px 14px;
+    border: 1px solid #D9CCB8;
+    border-radius: 7px;
+    background-color: #F4F0E6;
+    color: #333D32;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.sales-chart-header select:hover {
+    border-color: #78816A;
+}
+
+.sales-chart-header select:focus {
+    border-color: #78816A;
+    box-shadow: 0 0 0 3px rgba(120, 129, 106, 0.12);
+}
+
+
+/* ==============================
+   Monthly Orders Header
+================================= */
+
+.orders-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.orders-chart-header h3 {
+    margin: 0;
+}
+
+.orders-chart-header select {
+    padding: 9px 14px;
+    border: 1px solid #D9CCB8;
+    border-radius: 7px;
+    background-color: #F4F0E6;
+    color: #333D32;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.orders-chart-header select:hover {
+    border-color: #78816A;
+}
+
+.orders-chart-header select:focus {
+    border-color: #78816A;
+    box-shadow: 0 0 0 3px rgba(120, 129, 106, 0.12);
+}
+
+
+/* ==============================
+   Recharts Containers
+================================= */
+
+.chart-container {
+    width: 100%;
+    height: 300px;
+    min-width: 0;
+    position: relative;
+}
+
+
+/* ==============================
+   Dashboard Chart Grid
+================================= */
+
+.dashboard-chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.order-status-chart,
+.monthly-orders-chart {
+    height: 390px;
+    min-width: 0;
+}
+
+
+/* ==============================
+   Chart Axis Styling
+================================= */
+
+.chart-container .recharts-cartesian-axis-tick text {
+    fill: #78816A;
+    font-size: 12px;
+}
+
+.chart-container .recharts-cartesian-axis-line {
+    stroke: #E2DED2;
+}
+
+.chart-container .recharts-cartesian-grid-horizontal line {
+    stroke: #E2DED2;
+}
+
+.chart-container .recharts-tooltip-wrapper {
+    outline: none;
+}
+
+
+/* ==============================
+   Top Selling Products
+================================= */
+
+.top-selling-products {
+    margin-bottom: 25px;
+}
+
+.top-products-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.top-product-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #F4F0E6;
+    transition: 0.2s ease;
+}
+
+.top-product-item:hover {
+    background-color: #E9E7DA;
+}
+
+.top-product-item img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 1px solid #E2DED2;
+    flex-shrink: 0;
+}
+
+.top-product-info {
+    min-width: 0;
+}
+
+.top-product-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333D32;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.top-product-info p {
+    font-size: 13px;
+    color: #78816A;
+}
+
+
+/* ==============================
+   Low Stock Products
+================================= */
+
+.low-stock-products {
+    margin-bottom: 25px;
+}
+
+.low-stock-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.low-stock-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #F4F0E6;
+    transition: 0.2s ease;
+}
+
+.low-stock-item:hover {
+    background-color: #E9E7DA;
+}
+
+.low-stock-item img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 1px solid #E2DED2;
+    flex-shrink: 0;
+}
+
+.low-stock-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.low-stock-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333D32;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.low-stock-info p {
+    font-size: 13px;
+    color: #78816A;
+}
+
+.low-stock-warning {
+    background-color: #F1E4C9;
+    color: #98702F;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.out-of-stock {
+    background-color: #E8C9C1;
+    color: #A13D2D;
+}
+
+
+/* ==============================
+   Recent Orders
+================================= */
+
+.recent-orders {
+    overflow-x: auto;
+}
+
+.recent-orders table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.recent-orders thead {
+    background-color: #E9E7DA;
+}
+
+.recent-orders th {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    color: #526B4A;
+    white-space: nowrap;
+}
+
+.recent-orders td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #E2DED2;
+    font-size: 13px;
+    color: #333D32;
+    white-space: nowrap;
+}
+
+.recent-orders tbody tr {
+    transition: 0.2s ease;
+}
+
+.recent-orders tbody tr:hover {
+    background-color: #F4F0E6;
+}
+
+.recent-orders tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   Empty Messages
+================================= */
+
+.top-selling-products > p,
+.low-stock-products > p {
+    color: #78816A;
+    font-size: 14px;
+    padding: 15px 0;
+}
+
+.recent-orders tbody td[colspan="5"] {
+    text-align: center;
+    padding: 25px;
+    color: #78816A;
+}
+
+.admin-dashboard-message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    color: #333D32;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* ==============================
+   Tablet Responsive
+================================= */
+
+@media (max-width: 1200px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+/* ==============================
+   Small Tablet
+================================= */
+
+@media (max-width: 900px) {
+    .dashboard-chart-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ==============================
+   Mobile Responsive
+================================= */
+
+@media (max-width: 600px) {
+    .admin-dashboard {
+        padding: 16px;
+    }
+
+    .admin-dashboard > h2 {
+        font-size: 23px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .dashboard-card {
+        padding: 16px 13px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 12px;
+    }
+
+    .dashboard-card h2 {
+        font-size: 21px;
+    }
+
+    .sales-chart,
+    .order-status-chart,
+    .monthly-orders-chart {
+        height: 350px;
+        padding: 16px;
+    }
+
+    .sales-chart-header,
+    .orders-chart-header {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .sales-chart-header h3,
+    .orders-chart-header h3 {
+        font-size: 16px;
+    }
+
+    .sales-chart-header select,
+    .orders-chart-header select {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .chart-container {
+        height: 270px;
+    }
+
+    .top-selling-products,
+    .low-stock-products,
+    .recent-orders {
+        padding: 16px;
+    }
+
+    .sales-chart h3,
+    .order-status-chart h3,
+    .monthly-orders-chart h3,
+    .top-selling-products h3,
+    .low-stock-products h3,
+    .recent-orders h3 {
+        font-size: 16px;
+    }
+
+    .low-stock-item,
+    .top-product-item {
+        gap: 10px;
+    }
+
+    .low-stock-item img,
+    .top-product-item img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .low-stock-warning {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+}
+
+
+/* ==============================
+   Very Small Mobile
+================================= */
+
+@media (max-width: 380px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .low-stock-item {
+        flex-wrap: wrap;
+    }
+
+    .low-stock-warning {
+        margin-left: 55px;
+    }
+
+    .sales-chart-header,
+    .orders-chart-header {
+        align-items: flex-start;
+    }
+}
